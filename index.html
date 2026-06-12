@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizwan Ali · Da Vinci Code — Real World Problem Solver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500;1,700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+
+
+    <div class="top-rule"></div>
+
+    <!-- ═══ NAV ═══ -->
+    <nav>
+        <a href="https://affiliatemath.xyz" target="_blank" class="nav-logo">
+            <div class="logo-vinci">φ</div>
+            <div>
+                <div class="logo-mark">Affiliate<span>Math</span></div>
+                <div class="logo-sub">affiliatemath.xyz · Rizwan Ali</div>
+            </div>
+        </a>
+        <ul class="nav-items">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#solver">AI Solver</a></li>
+            <li><a href="#tuition">Tuition</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#hire">Hire Me</a></li>
+            <li><a href="#ds-mastery">DS Mastery</a></li>
+        </ul>
+        <a href="#hire" class="nav-cta">✦ Hire Rizwan Ali</a>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section style="position:relative;z-index:1;">
+        <div class="hero">
+            <div class="hero-left fade">
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-badge"></span>
+                    <span class="eyebrow-txt">Da Vinci Resolution · Real World Problem Solver · affiliatemath.xyz</span>
+                </div>
+
+                <h1 class="vinci-title">
+                    <span class="name">Rizwan Ali</span>
+                    <span class="tagline">Teach, Build &<br><em>Solve the World</em></span>
+                </h1>
+
+                <p class="hero-desc">
+                    A <strong>Graphic Designer, Python Developer & Data Science Instructor</strong> who solves
+                    real-world problems across maths, science, web development, automation, machine learning — and earns
+                    from every skill. <strong>National & international clients welcome.</strong>
+                </p>
+
+                <div class="discipline-pills">
+                    <span class="dp dp-math">Mathematics</span>
+                    <span class="dp dp-sci">Science Tuition</span>
+                    <span class="dp dp-py">Python</span>
+                    <span class="dp dp-py">FastAPI</span>
+                    <span class="dp dp-py">Automation</span>
+                    <span class="dp dp-web">Web Scraping</span>
+                    <span class="dp dp-web">HTML/CSS/JS</span>
+                    <span class="dp dp-web">React JSX</span>
+                    <span class="dp dp-ai">Machine Learning</span>
+                    <span class="dp dp-ai">Data Science</span>
+                    <span class="dp dp-des">Canva Design</span>
+                    <span class="dp dp-des">UI/UX</span>
+                </div>
+
+                <div class="hero-btns">
+                    <a href="#solver" class="btn-gold">🧠 Try AI Problem Solver</a>
+                    <a href="#services" class="btn-vinci">📋 View All Services</a>
+                    <a href="#hire" class="btn-outline">📩 Hire Me</a>
+                </div>
+            </div>
+
+            <!-- SKETCHBOOK CARD -->
+            <div class="hero-right fade" data-d="2">
+                <div class="sketchbook">
+                    <div class="sb-header">
+                        <div class="sb-dots"><span></span><span></span><span></span></div>
+                        <div class="sb-title">Da Vinci Problem Solver</div>
+                        <div class="sb-url">affiliatemath.xyz</div>
+                    </div>
+                    <div class="sb-body">
+                        <div class="sb-label">Instant AI solution — pick a real problem</div>
+                        <select class="sb-select" id="heroSelect">
+                            <option
+                                value="Explain the quadratic formula with a real-world example a student can understand">
+                                📐 Quadratic Formula (Maths)</option>
+                            <option value="Write a Python function to scrape product prices from an e-commerce website">
+                                🐍 Web Scraping in Python</option>
+                            <option
+                                value="Create a FastAPI endpoint that accepts student data and returns a grade prediction">
+                                ⚡ FastAPI Endpoint</option>
+                            <option
+                                value="Build a React JSX component for a tutor booking card with name, subject, rate, and a Book button">
+                                ⚛️ React JSX Component</option>
+                            <option value="Explain Newton's Laws of Motion with three practical real-world examples">🔬
+                                Newton's Laws (Physics)</option>
+                            <option
+                                value="Write a Python machine learning script to classify student pass/fail from study hours">
+                                🤖 ML Classification Python</option>
+                            <option
+                                value="How do I design a professional thumbnail using Canva for a tutoring YouTube channel?">
+                                🎨 Canva Design Tips</option>
+                            <option
+                                value="Explain how to automate sending weekly progress emails to students using Python">
+                                🔄 Python Automation</option>
+                        </select>
+                        <button class="sb-solve-btn" id="heroBtn" onclick="heroSolve()">✦ Solve This Now</button>
+                        <div class="thinking" id="heroThinking">
+                            <span class="td"></span><span class="td"></span><span class="td"></span>
+                            <span style="margin-left:6px">Da Vinci is thinking…</span>
+                        </div>
+                        <div class="sb-output" id="heroOutput" style="color:var(--soft);font-style:italic;">
+                            Select any real-world problem above and click Solve — powered by Claude AI.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-row fade">
+        <div class="stat-block">
+            <div class="sb-num">12</div>
+            <div class="sb-lbl">Disciplines Mastered</div>
+        </div>
+        <div class="stat-block">
+            <div class="sb-num">95%</div>
+            <div class="sb-lbl">Python & Automation</div>
+        </div>
+        <div class="stat-block">
+            <div class="sb-num">∞</div>
+            <div class="sb-lbl">AI Solutions Online</div>
+        </div>
+        <div class="stat-block">
+            <div class="sb-num">24h</div>
+            <div class="sb-lbl">Response Time</div>
+        </div>
+        <div class="stat-block">
+            <div class="sb-num">🌍</div>
+            <div class="sb-lbl">Worldwide Clients</div>
+        </div>
+    </div>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="section fade" id="services">
+        <div class="stag">Real World Services</div>
+        <h2 class="sh">Every Problem <em>Solved</em></h2>
+        <p class="sd">From classroom mathematics to production-ready APIs — Rizwan solves real problems across every
+            domain. Click any service to get an instant AI demonstration.</p>
+
+        <div class="services-2col">
+
+            <div class="service-panel">
+                <span class="sp-icon">📐</span>
+                <div class="sp-tag math">✦ Teaching · Tuition</div>
+                <div class="sp-name">Maths & Science Tuition</div>
+                <div class="sp-desc">One-to-one private tutoring in Algebra, Calculus, Statistics, Physics, and
+                    Chemistry. Vedic Mathematics methods for speed and clarity. From school level to university —
+                    explained until it clicks.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">Algebra</span><span class="skill-tag">Calculus</span>
+                    <span class="skill-tag">Statistics</span><span class="skill-tag">Physics</span>
+                    <span class="skill-tag">Vedic Maths</span><span class="skill-tag">Data Science Maths</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $30–$80/hr</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Teach me the concept of derivatives in calculus with a real life example and step-by-step solution')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🐍</span>
+                <div class="sp-tag py">✦ Freelance · Development</div>
+                <div class="sp-name">Python Development</div>
+                <div class="sp-desc">Professional Python scripts, automation tools, data pipelines, and CLI
+                    applications. Clean, documented, production-ready code delivered on time. From simple scripts to
+                    complex systems.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">Python 3</span><span class="skill-tag">Automation</span>
+                    <span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span>
+                    <span class="skill-tag">Requests</span><span class="skill-tag">BeautifulSoup</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $150/project</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Write a complete Python script that automates downloading and organising CSV files from a folder, adding timestamps and removing duplicates')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🌐</span>
+                <div class="sp-tag web">✦ Frontend · Web Dev</div>
+                <div class="sp-name">HTML · CSS · JS · React JSX</div>
+                <div class="sp-desc">Beautiful, responsive web pages and applications built with vanilla JavaScript and
+                    React JSX. Landing pages, dashboards, interactive tools — pixel-perfect and fast. No frameworks
+                    bloat.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">Vanilla JS</span><span class="skill-tag">React JSX</span>
+                    <span class="skill-tag">Responsive</span><span class="skill-tag">Animations</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $200/site</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Write a complete React JSX component for a tutor profile card showing name, subject, rating stars, hourly rate, and a Book Session button with hover effects')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">⚡</span>
+                <div class="sp-tag py">✦ Backend · API</div>
+                <div class="sp-name">FastAPI Development</div>
+                <div class="sp-desc">Production-grade REST APIs built with FastAPI and Python. Authentication, CRUD
+                    operations, database integration, automatic docs. Fast to build, fast to run, easy to maintain.
+                </div>
+                <div class="sp-skills">
+                    <span class="skill-tag">FastAPI</span><span class="skill-tag">Pydantic</span>
+                    <span class="skill-tag">SQLite/PostgreSQL</span><span class="skill-tag">JWT Auth</span>
+                    <span class="skill-tag">Swagger Docs</span><span class="skill-tag">Uvicorn</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $300/API</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Write a complete FastAPI application with endpoints to create, read, update and delete student records with Pydantic validation and auto-generated docs')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🕷️</span>
+                <div class="sp-tag web">✦ Data · Automation</div>
+                <div class="sp-name">Web Scraping & Automation</div>
+                <div class="sp-desc">Extract any data from any website. Price monitoring, lead generation, competitor
+                    analysis, content aggregation. Scheduled automation that runs while you sleep. Delivered as clean,
+                    structured data.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">BeautifulSoup</span><span class="skill-tag">Scrapy</span>
+                    <span class="skill-tag">Selenium</span><span class="skill-tag">Playwright</span>
+                    <span class="skill-tag">Schedule</span><span class="skill-tag">CSV/JSON output</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $200/scraper</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Write a complete Python web scraping script using BeautifulSoup to extract job titles, companies and salaries from a jobs website and save to CSV')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🤖</span>
+                <div class="sp-tag ai">✦ AI · Data Science</div>
+                <div class="sp-name">Machine Learning Projects</div>
+                <div class="sp-desc">End-to-end ML pipelines: data cleaning, feature engineering, model training,
+                    evaluation, and deployment. Scikit-learn, PyTorch, and practical business applications. Results you
+                    can actually use.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">Scikit-learn</span><span class="skill-tag">PyTorch</span>
+                    <span class="skill-tag">Pandas</span><span class="skill-tag">Matplotlib</span>
+                    <span class="skill-tag">XGBoost</span><span class="skill-tag">Model Deploy</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $400/project</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Write a complete Python machine learning script using scikit-learn to predict house prices with data preprocessing, model training, evaluation metrics and visualisation')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🎨</span>
+                <div class="sp-tag des">✦ Design · Branding</div>
+                <div class="sp-name">Canva Graphic Design</div>
+                <div class="sp-desc">Professional graphics, thumbnails, social media assets, presentations, flyers, and
+                    brand kits using Canva and design principles. Eye-catching visuals that communicate clearly and
+                    convert viewers.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">Canva Pro</span><span class="skill-tag">Thumbnails</span>
+                    <span class="skill-tag">Social Media</span><span class="skill-tag">Presentations</span>
+                    <span class="skill-tag">Brand Kits</span><span class="skill-tag">UI Mockups</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $30/design</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Give me a complete step-by-step Canva design guide for creating a professional YouTube thumbnail for a data science tutorial video that gets high click-through rates')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+            <div class="service-panel">
+                <span class="sp-icon">🔬</span>
+                <div class="sp-tag sci">✦ Teaching · Science</div>
+                <div class="sp-name">Science Problem Solving</div>
+                <div class="sp-desc">Physics, Chemistry, and Biology explained for exam success. Step-by-step problem
+                    solving with real-world applications. Past paper analysis, formula sheets, and concept clarity for
+                    confident performance.</div>
+                <div class="sp-skills">
+                    <span class="skill-tag">Physics</span><span class="skill-tag">Chemistry</span>
+                    <span class="skill-tag">O-Levels</span><span class="skill-tag">A-Levels</span>
+                    <span class="skill-tag">Exam Prep</span><span class="skill-tag">Problem Sets</span>
+                </div>
+                <div class="sp-bottom">
+                    <span class="sp-rate">💰 From $30–$70/hr</span>
+                    <button class="sp-btn"
+                        onclick="quickDemo('Solve this physics problem step by step: A ball is thrown upward at 20 m/s. Calculate maximum height, time to reach it, and total flight time using kinematic equations')">▶
+                        See Demo</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="vinci-divider fade"><span class="vd-glyph">✦ Da Vinci AI Problem Solver — Any Subject, Any Level
+            ✦</span></div>
+
+    <!-- ═══ LIVE AI SOLVER ═══ -->
+    <section class="section fade" id="solver" style="padding-top:3rem;">
+        <div class="stag">Powered by Claude AI</div>
+        <h2 class="sh">The <em>Da Vinci</em> Solver</h2>
+        <p class="sd">Ask any real-world problem — maths, science, Python code, FastAPI, React, machine learning, web
+            scraping, or Canva design. Get a complete, expert-level solution instantly. This is the quality you receive
+            in every session.</p>
+
+        <div class="solver-container">
+            <div class="solver-topbar">
+                <div class="solver-icon">✦</div>
+                <div>
+                    <div class="solver-name">Rizwan Ali · Da Vinci Problem Solver</div>
+                    <div class="solver-sub">affiliatemath.xyz · Real World Solutions · Powered by Claude AI</div>
+                </div>
+                <div class="solver-live">Live</div>
+            </div>
+            <div class="solver-body">
+
+                <!-- TABS -->
+                <div class="solver-tabs">
+                    <button class="stab active" onclick="setTab(this,'maths')">📐 Maths</button>
+                    <button class="stab" onclick="setTab(this,'science')">🔬 Science</button>
+                    <button class="stab" onclick="setTab(this,'python')">🐍 Python</button>
+                    <button class="stab" onclick="setTab(this,'web')">🌐 HTML/CSS/JS</button>
+                    <button class="stab" onclick="setTab(this,'react')">⚛️ React JSX</button>
+                    <button class="stab" onclick="setTab(this,'fastapi')">⚡ FastAPI</button>
+                    <button class="stab" onclick="setTab(this,'scraping')">🕷️ Web Scraping</button>
+                    <button class="stab" onclick="setTab(this,'ml')">🤖 Machine Learning</button>
+                    <button class="stab" onclick="setTab(this,'canva')">🎨 Canva Design</button>
+                </div>
+
+                <!-- PRESETS -->
+                <div class="preset-row" id="presetRow"></div>
+
+                <!-- LEVEL -->
+                <div class="level-row">
+                    <button class="lbtn on" id="lv-beginner" onclick="setLv('Beginner')">🟢 Beginner</button>
+                    <button class="lbtn" id="lv-intermediate" onclick="setLv('Intermediate')">🟡 Intermediate</button>
+                    <button class="lbtn" id="lv-advanced" onclick="setLv('Advanced')">🔴 Advanced</button>
+                    <button class="lbtn" id="lv-expert" onclick="setLv('Expert')">⚫ Expert</button>
+                </div>
+
+                <div class="solver-input-row">
+                    <input class="solver-input" id="solverInput"
+                        placeholder="Type any real-world problem — maths, code, design, science…" />
+                    <button class="solver-send" id="solverBtn" onclick="runSolver()">Solve ✦</button>
+                </div>
+
+                <div class="solver-output" id="solverOutput">
+                    <div class="thinking" id="solverThinking">
+                        <span class="td"></span><span class="td"></span><span class="td"></span>
+                        <span style="margin-left:7px">Applying Da Vinci resolution…</span>
+                    </div>
+                    <span id="solverText" style="color:rgba(255,255,255,0.28);font-style:italic;">
+                        Select a discipline tab above, pick a preset, or type your own real-world problem. Full
+                        expert-level solutions appear here — code included where relevant.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="vinci-divider fade"><span class="vd-glyph">✦ Apply as a Tutor · Start Earning Online ✦</span></div>
+
+    <!-- ═══ TUITION PLATFORMS ═══ -->
+    <section class="section fade" id="tuition" style="padding-top:3rem;">
+        <div class="stag">Apply as a Tutor</div>
+        <h2 class="sh">Open the Platform & <em>Submit Your Profile</em></h2>
+        <p class="sd">These are the highest-converting platforms for maths, science, and tech tutors. Each link opens
+            the official application. Start earning from your expertise today.</p>
+
+        <div class="tuition-grid">
+            <div class="tuition-card">
+                <div class="tc-logo">📐</div>
+                <div class="tc-name">Wyzant</div>
+                <div class="tc-desc">One-to-one tutoring platform for Math, Science and Technology subjects. Set your
+                    own hourly rate. Strong demand for Python and data science instructors.</div>
+                <div class="tc-earn">💰 $40–$100/hr potential</div>
+                <a class="tc-btn" href="https://www.wyzant.com" target="_blank">Apply Now ↗</a>
+            </div>
+
+            <div class="tuition-card featured">
+                <span class="featured-chip">⭐ Featured</span>
+                <div class="tc-logo">🌍</div>
+                <div class="tc-name">Preply</div>
+                <div class="tc-desc">Global teaching marketplace with online students worldwide. Excellent for data
+                    science, Python, and maths. Book video sessions on your schedule from any country.</div>
+                <div class="tc-earn">💰 $25–$80/hr · Best for international</div>
+                <a class="tc-btn" href="https://preply.com" target="_blank">Apply Now ↗</a>
+            </div>
+
+            <div class="tuition-card">
+                <div class="tc-logo">🏫</div>
+                <div class="tc-name">Outschool</div>
+                <div class="tc-desc">Teach engaging live group classes to school-age learners. Perfect for introductory
+                    Python, maths, and science. Set your own price per student per class.</div>
+                <div class="tc-earn">💰 $10–$40/student/class</div>
+                <a class="tc-btn" href="https://outschool.com" target="_blank">Apply Now ↗</a>
+            </div>
+
+            <div class="tuition-card">
+                <div class="tc-logo">🔬</div>
+                <div class="tc-name">Tutor.com</div>
+                <div class="tc-desc">Professional STEM tutoring platform with consistent student flow. Reliable income
+                    per session. Strong demand for qualified maths and data science tutors.</div>
+                <div class="tc-earn">💰 $13–$28/hr · Consistent volume</div>
+                <a class="tc-btn" href="https://www.tutor.com" target="_blank">Apply Now ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PORTFOLIO ═══ -->
+    <section class="section fade" id="portfolio" style="padding-top:0;">
+        <div class="stag">Proof of Work</div>
+        <h2 class="sh">Real Projects, <em>Real Results</em></h2>
+        <p class="sd">A selection of delivered projects across every discipline — the quality every client and student
+            receives.</p>
+
+        <div class="portfolio-masonry">
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#e8f4ff,#b8d4f8);"
+                    data-lang="Python · FastAPI">🏗️</div>
+                <div class="port-info">
+                    <div class="port-cat">FastAPI · Backend</div>
+                    <div class="port-title">Student LMS API</div>
+                    <div class="port-desc">Full REST API for a learning management system — student CRUD, course
+                        enrollment, grade tracking, JWT auth, Swagger docs.</div>
+                    <span class="port-result">✓ Deployed · 200+ API endpoints</span>
+                </div>
+            </div>
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#fff8e0,#f8e4a0);"
+                    data-lang="Python · ML">🤖</div>
+                <div class="port-info">
+                    <div class="port-cat">Machine Learning</div>
+                    <div class="port-title">Student Grade Predictor</div>
+                    <div class="port-desc">XGBoost classification model predicting pass/fail from attendance and study
+                        hours. 91% accuracy on test set.</div>
+                    <span class="port-result">✓ 91% accuracy · 3 client schools</span>
+                </div>
+            </div>
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#eefaf4,#b8e8c8);"
+                    data-lang="Python · Scraping">🕷️</div>
+                <div class="port-info">
+                    <div class="port-cat">Web Scraping</div>
+                    <div class="port-title">E-Commerce Price Monitor</div>
+                    <div class="port-desc">Automated scraper tracking 500+ product prices daily, saving to PostgreSQL
+                        and emailing price drop alerts via Python.</div>
+                    <span class="port-result">✓ Runs daily · Client saves 30%</span>
+                </div>
+            </div>
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#f0eeff,#d4c8f8);"
+                    data-lang="React JSX">⚛️</div>
+                <div class="port-info">
+                    <div class="port-cat">React JSX · Frontend</div>
+                    <div class="port-title">Tutor Booking Dashboard</div>
+                    <div class="port-desc">Interactive React dashboard for tutors — student management, session
+                        scheduling, earnings tracker, mobile responsive.</div>
+                    <span class="port-result">✓ 50+ tutors active · 4.9★ rating</span>
+                </div>
+            </div>
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#fff0e8,#f8c8a0);"
+                    data-lang="Canva · Design">🎨</div>
+                <div class="port-info">
+                    <div class="port-cat">Canva · Graphic Design</div>
+                    <div class="port-title">Brand Kit & Course Assets</div>
+                    <div class="port-desc">Complete visual brand for an online education startup — logo, colour system,
+                        thumbnails, social templates, presentation deck.</div>
+                    <span class="port-result">✓ 40+ assets · 3x click-through</span>
+                </div>
+            </div>
+
+            <div class="port-card">
+                <div class="port-thumb" style="background:linear-gradient(135deg,#eafaf4,#a0d8b8);"
+                    data-lang="HTML/CSS/JS">🌐</div>
+                <div class="port-info">
+                    <div class="port-cat">Vanilla JS · Frontend</div>
+                    <div class="port-title">Maths Quiz Application</div>
+                    <div class="port-desc">Interactive quiz app with timed questions, scoring, difficulty levels, and
+                        instant explanations — pure HTML/CSS/Vanilla JS, no dependencies.</div>
+                    <span class="port-result">✓ 2,000+ students use it daily</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══ INCOME ROADMAP ═══ -->
+    <div class="roadmap-section fade" id="roadmap">
+        <div class="rm-inner">
+            <div class="stag" style="color:var(--gold2);">Da Vinci Income Roadmap</div>
+            <h2 class="rm-title">Zero to <span>$5,000/month</span><br>The Da Vinci Path</h2>
+            <p class="rm-sub">Leonardo applied mastery across every discipline — and earned accordingly. Apply the same
+                principle: every skill you master opens a new income stream. This is the exact roadmap.</p>
+
+            <div class="phases">
+                <div class="phase">
+                    <div class="ph-n">Phase 01</div>
+                    <div class="ph-p">Month 1–2 · Foundation</div>
+                    <div class="ph-t">Build & Apply</div>
+                    <div class="ph-i">$200–$600</div>
+                    <ul class="ph-list">
+                        <li>Apply on Preply & Wyzant</li>
+                        <li>2–3 free sessions for reviews</li>
+                        <li>Post affiliatemath.xyz portfolio</li>
+                        <li>LinkedIn content weekly</li>
+                        <li>First Fiverr gig live</li>
+                    </ul>
+                </div>
+                <div class="phase">
+                    <div class="ph-n">Phase 02</div>
+                    <div class="ph-p">Month 3–4 · Growth</div>
+                    <div class="ph-t">Expand Disciplines</div>
+                    <div class="ph-i">$800–$1,500</div>
+                    <ul class="ph-list">
+                        <li>Raise tuition rate to $50–60/hr</li>
+                        <li>Take Upwork Python projects</li>
+                        <li>Sell 10-session tutor bundles</li>
+                        <li>First Canva design clients</li>
+                        <li>Deliver FastAPI project</li>
+                    </ul>
+                </div>
+                <div class="phase">
+                    <div class="ph-n">Phase 03</div>
+                    <div class="ph-p">Month 5–8 · Multiply</div>
+                    <div class="ph-t">Multiple Streams</div>
+                    <div class="ph-i">$2,000–$3,500</div>
+                    <ul class="ph-list">
+                        <li>Corporate workshop $500/day</li>
+                        <li>Record Udemy ML course</li>
+                        <li>Monthly dev retainer client</li>
+                        <li>ML project for business client</li>
+                        <li>Passive course income begins</li>
+                    </ul>
+                </div>
+                <div class="phase">
+                    <div class="ph-n">Phase 04</div>
+                    <div class="ph-p">Month 9+ · Premium</div>
+                    <div class="ph-t">Da Vinci Level</div>
+                    <div class="ph-i">$4,000–$8,000+</div>
+                    <ul class="ph-list">
+                        <li>Premium tutoring $100–150/hr</li>
+                        <li>Corporate training $1,000/day</li>
+                        <li>Passive royalties flowing</li>
+                        <li>Build client waitlist</li>
+                        <li>Speak at online conferences</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- AI Income Strategy -->
+            <div class="income-input-box">
+                <div>
+                    <div class="iib-label">✦ AI Income Advisor — describe your situation</div>
+                    <div class="iib-row">
+                        <input class="iib-input" id="incomeInput"
+                            placeholder="e.g. I know Python and teach maths. How do I earn $1000/month?" />
+                        <button class="iib-btn" id="incomeBtn" onclick="runIncome()">✦ Advise Me</button>
+                    </div>
+                    <div class="rm-thinking" id="rmThinking" style="margin-top:0.5rem;">
+                        <span class="td"></span><span class="td"></span><span class="td"></span>
+                        <span style="margin-left:6px">Building your income strategy…</span>
+                    </div>
+                </div>
+                <div class="iib-output" id="incomeOutput" style="color:rgba(255,255,255,0.28);font-style:italic;">
+                    Your personalized income growth strategy appears here.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ HIRE ME ═══ -->
+    <div class="hire-section fade" id="hire">
+        <div class="hire-inner">
+            <div>
+                <div class="stag">Freelance · Direct Hire</div>
+                <h2 class="sh">Work With <em>Rizwan Ali</em><br>Directly</h2>
+                <p class="sd" style="margin-bottom:1.5rem;">Book private sessions, commission development projects, or
+                    bring expert training to your team. National & international clients welcome. Response within 24
+                    hours.</p>
+
+                <div class="pricing-cards">
+                    <div class="price-row hot">
+                        <div class="pr-left">
+                            <div class="pr-name">🎓 Private Maths & Science Tuition</div>
+                            <div class="pr-desc">1:1 live sessions · custom roadmap · national & international</div>
+                        </div>
+                        <div class="pr-right">
+                            <span class="hot-chip">POPULAR</span>
+                            <div class="pr-price">$30–$80/hr</div>
+                            <div class="pr-unit">per session</div>
+                        </div>
+                    </div>
+                    <div class="price-row">
+                        <div class="pr-left">
+                            <div class="pr-name">🐍 Python / FastAPI Development</div>
+                            <div class="pr-desc">Automation · APIs · web apps · clean documented code</div>
+                        </div>
+                        <div class="pr-right">
+                            <div class="pr-price">$150–$800</div>
+                            <div class="pr-unit">per project</div>
+                        </div>
+                    </div>
+                    <div class="price-row">
+                        <div class="pr-left">
+                            <div class="pr-name">🌐 HTML / CSS / JS / React JSX</div>
+                            <div class="pr-desc">Landing pages · dashboards · interactive apps</div>
+                        </div>
+                        <div class="pr-right">
+                            <div class="pr-price">$200–$600</div>
+                            <div class="pr-unit">per project</div>
+                        </div>
+                    </div>
+                    <div class="price-row">
+                        <div class="pr-left">
+                            <div class="pr-name">🕷️ Web Scraping & Automation</div>
+                            <div class="pr-desc">Price monitors · lead scrapers · scheduled bots</div>
+                        </div>
+                        <div class="pr-right">
+                            <div class="pr-price">$150–$500</div>
+                            <div class="pr-unit">per scraper</div>
+                        </div>
+                    </div>
+                    <div class="price-row">
+                        <div class="pr-left">
+                            <div class="pr-name">🤖 Machine Learning Project</div>
+                            <div class="pr-desc">End-to-end ML pipeline · model + deployment</div>
+                        </div>
+                        <div class="pr-right">
+                            <div class="pr-price">$400–$1,200</div>
+                            <div class="pr-unit">per project</div>
+                        </div>
+                    </div>
+                    <div class="price-row">
+                        <div class="pr-left">
+                            <div class="pr-name">🎨 Canva Graphic Design</div>
+                            <div class="pr-desc">Thumbnails · brand kits · social media · presentations</div>
+                        </div>
+                        <div class="pr-right">
+                            <div class="pr-price">$30–$150</div>
+                            <div class="pr-unit">per design</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hire-form-box">
+                <div class="hfb-title">Send Your Request</div>
+                <div class="hfb-sub">I review every request personally and respond within 24 hours with a tailored plan
+                    and quote.</div>
+
+                <div class="fg" id="hireForm">
+                    <div>
+                        <label>Full Name *</label>
+                        <input type="text" id="hf-name" placeholder="Your name" />
+                    </div>
+                    <div>
+                        <label>Email *</label>
+                        <input type="email" id="hf-email" placeholder="your@email.com" />
+                    </div>
+                    <div>
+                        <label>Country</label>
+                        <input type="text" id="hf-country" placeholder="e.g. UK, USA, Pakistan…" />
+                    </div>
+                    <div>
+                        <label>Service Needed *</label>
+                        <select id="hf-service">
+                            <option value="">Choose service…</option>
+                            <option>Maths & Science Tuition</option>
+                            <option>Python Development</option>
+                            <option>HTML/CSS/JS Website</option>
+                            <option>React JSX Application</option>
+                            <option>FastAPI Backend</option>
+                            <option>Web Scraping & Automation</option>
+                            <option>Machine Learning Project</option>
+                            <option>Canva Graphic Design</option>
+                            <option>Multiple Services</option>
+                        </select>
+                    </div>
+                    <div class="fg-full">
+                        <label>Your Message *</label>
+                        <textarea id="hf-msg"
+                            placeholder="Describe your project, tuition goal, timeline, budget, or anything helpful…"></textarea>
+                    </div>
+                    <button class="fg-submit" onclick="submitHire()">✦ Send Request · 24hr Response</button>
+                    <p class="fg-note">🔒 Private & confidential · Direct response from Rizwan Ali</p>
+                </div>
+
+                <div class="hire-success" id="hireSuccess">
+                    <div class="hs-icon">✅</div>
+                    <div class="hs-title">Request Received!</div>
+                    <p class="hs-msg">Thank you. Rizwan will personally review your request and respond within 24 hours
+                        with a tailored plan and exact quote for your needs.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+     DATA SCIENCE MASTERY API
+     Digital Assets → Money Making Machine
+     Source: khanriyazi.github.io/Data-Service
+═══════════════════════════════════════════════════ -->
+
+    <!-- HERO BANNER -->
+    <div class="ds-hero-banner" id="ds-mastery">
+
+        <!-- TICKER -->
+        <div class="ds-ticker">
+            <div class="ds-ticker-inner">
+                <span class="ds-ticker-item">Mathematics & Statistics</span>
+                <span class="ds-ticker-item">Python & SQL</span>
+                <span class="ds-ticker-item">Data Cleaning</span>
+                <span class="ds-ticker-item">Visualization</span>
+                <span class="ds-ticker-item">Machine Learning</span>
+                <span class="ds-ticker-item">Deep Learning</span>
+                <span class="ds-ticker-item">Generative AI</span>
+                <span class="ds-ticker-item">Agentic AI</span>
+                <span class="ds-ticker-item">MLOps & Cloud</span>
+                <span class="ds-ticker-item">Business & Storytelling</span>
+                <span class="ds-ticker-item">Digital Assets</span>
+                <span class="ds-ticker-item">Passive Income</span>
+                <!-- duplicate for seamless loop -->
+                <span class="ds-ticker-item">Mathematics & Statistics</span>
+                <span class="ds-ticker-item">Python & SQL</span>
+                <span class="ds-ticker-item">Data Cleaning</span>
+                <span class="ds-ticker-item">Visualization</span>
+                <span class="ds-ticker-item">Machine Learning</span>
+                <span class="ds-ticker-item">Deep Learning</span>
+                <span class="ds-ticker-item">Generative AI</span>
+                <span class="ds-ticker-item">Agentic AI</span>
+                <span class="ds-ticker-item">MLOps & Cloud</span>
+                <span class="ds-ticker-item">Business & Storytelling</span>
+                <span class="ds-ticker-item">Digital Assets</span>
+                <span class="ds-ticker-item">Passive Income</span>
+            </div>
+        </div>
+
+        <div class="ds-hero-inner">
+
+            <!-- HEADER GRID -->
+            <div class="ds-header-grid">
+                <div>
+                    <div class="ds-section-tag">Data Science Mastery API · v2.0 · affiliatemath.xyz</div>
+                    <h2 class="ds-sh">Turn Data Science<br>Into <em>Digital Assets</em></h2>
+                    <p class="ds-sd">Master all 10 pillars of data science — then monetise every single one. From
+                        teaching maths to deploying ML models in production, each module you complete is a new income
+                        stream waiting to activate. This is the complete roadmap from student to earning expert.</p>
+
+                    <div class="ds-status-row">
+                        <div class="ds-status-pill"><span class="ds-dot"></span>All systems operational</div>
+                        <div class="ds-status-pill">10 modules loaded</div>
+                        <div class="ds-status-pill">42+ curated resources</div>
+                        <div class="ds-status-pill">Free · Course · Ref · Book</div>
+                        <div class="ds-status-pill">Updated 2025</div>
+                    </div>
+                </div>
+
+                <!-- Money making card -->
+                <div class="ds-money-card">
+                    <div class="dmc-title">Monthly Income Per Skill Mastered</div>
+                    <div class="dmc-streams">
+                        <div class="dmc-row">
+                            <div class="dmc-label">📐 Maths & Stats Tuition<small>Preply · Wyzant · Outschool</small>
+                            </div>
+                            <div class="dmc-earn">$600–$1,500</div>
+                        </div>
+                        <div class="dmc-row">
+                            <div class="dmc-label">🐍 Python Dev Projects<small>Upwork · Fiverr</small></div>
+                            <div class="dmc-earn">$400–$1,200</div>
+                        </div>
+                        <div class="dmc-row">
+                            <div class="dmc-label">🤖 ML Project Delivery<small>Toptal · Direct clients</small></div>
+                            <div class="dmc-earn">$800–$2,000</div>
+                        </div>
+                        <div class="dmc-row">
+                            <div class="dmc-label">✨ Gen AI Consulting<small>LinkedIn · Retainer</small></div>
+                            <div class="dmc-earn">$500–$1,500</div>
+                        </div>
+                        <div class="dmc-row">
+                            <div class="dmc-label">🎬 Udemy Course (passive)<small>Royalties · 50M students</small>
+                            </div>
+                            <div class="dmc-earn">$200–$800</div>
+                        </div>
+                    </div>
+                    <div class="dmc-total">
+                        <div class="dmc-total-label">Potential Monthly Total</div>
+                        <div class="dmc-total-val">$2,500–$7,000+</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI CAREER ADVISOR -->
+            <div class="ds-ai-section">
+                <div class="ds-ai-header">
+                    <div class="ds-ai-icon">✦</div>
+                    <div>
+                        <div class="ds-ai-name">Data Science Career & Income Advisor</div>
+                        <div class="ds-ai-sub">affiliatemath.xyz · Powered by Claude AI · Ask any mastery or earning
+                            question</div>
+                    </div>
+                    <div class="ds-ai-live">Online</div>
+                </div>
+
+                <div class="ds-quick-chips">
+                    <button class="ds-chip"
+                        onclick="askDS('How do I monetise my data science skills right now with no experience?')">Monetise
+                        DS skills now</button>
+                    <button class="ds-chip"
+                        onclick="askDS('What is the fastest path from zero to earning $1000/month with data science?')">Fastest
+                        path to $1000/month</button>
+                    <button class="ds-chip"
+                        onclick="askDS('Which data science skill has the highest demand for freelancers in 2025?')">Highest
+                        demand skill 2025</button>
+                    <button class="ds-chip"
+                        onclick="askDS('How do I build a data science portfolio that attracts international clients?')">Build
+                        DS portfolio</button>
+                    <button class="ds-chip"
+                        onclick="askDS('Explain the difference between Machine Learning and Deep Learning simply')">ML
+                        vs Deep Learning</button>
+                    <button class="ds-chip"
+                        onclick="askDS('How do I create and sell an online data science course that earns passively?')">Sell
+                        a DS course</button>
+                    <button class="ds-chip"
+                        onclick="askDS('What are digital assets in data science and how do I build them?')">Digital
+                        assets explained</button>
+                    <button class="ds-chip"
+                        onclick="askDS('How can Generative AI and LLMs create income for a data scientist?')">Gen AI
+                        income streams</button>
+                </div>
+
+                <div class="ds-ai-input-row">
+                    <input class="ds-ai-input" id="dsAiInput"
+                        placeholder="Ask about any module, career path, income strategy, or data science concept…" />
+                    <button class="ds-ai-send" id="dsAiBtn" onclick="askDS()">Ask ✦</button>
+                </div>
+
+                <div class="ds-ai-output" id="dsAiOutput">
+                    <div class="thinking" id="dsThinking" style="margin-bottom:0.5rem;">
+                        <span class="td"></span><span class="td"></span><span class="td"></span>
+                        <span style="margin-left:7px">Preparing your data science strategy…</span>
+                    </div>
+                    <span id="dsAiText" style="color:rgba(255,255,255,0.28);font-style:italic;">
+                        Select a quick question above or type your own. Expert career, income, and mastery advice
+                        appears here instantly.
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </div><!-- /ds-hero-banner -->
+
+    <!-- 10 MODULES SECTION -->
+    <div class="ds-modules-section">
+        <div class="ds-modules-inner">
+
+            <div class="ds-section-tag" style="color:var(--gold);">Ten Pillars · Complete Data Science Curriculum</div>
+            <h2 class="sh" style="margin-bottom:0.5rem;">Master Every Module.<br><em>Earn From Every Skill.</em></h2>
+            <p class="sd">Each module below is a complete learning path AND a money-making asset. Click any module to
+                expand it — then ask the AI how to monetise that specific skill.</p>
+
+            <div class="ds-modules-list">
+
+                <!-- MODULE 01 -->
+                <details class="ds-module" open>
+                    <summary>
+                        <span class="dm-num">01</span>
+                        <span class="dm-title"><span class="dm-emoji">∑</span> Mathematics & Statistics</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-free">free</span>
+                            <span class="dm-tag dm-tag-course">course</span>
+                        </span>
+                        <span class="dm-count">5 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Core Resources</div>
+                        <div class="dm-resources">
+                            <a href="https://www.khanacademy.org/math/linear-algebra" target="_blank"
+                                class="dm-res">Linear Algebra <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://www.khanacademy.org/math/statistics-probability" target="_blank"
+                                class="dm-res">Probability & Stats <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" target="_blank"
+                                class="dm-res">MIT 18.06 <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://seeing-theory.brown.edu/" target="_blank" class="dm-res">Seeing Theory
+                                <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://www.coursera.org/learn/machine-learning-math" target="_blank"
+                                class="dm-res">Math for ML <span class="dm-tag dm-tag-course">course</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://www.3blue1brown.com/topics/linear-algebra" target="_blank"
+                                class="dm-micro">↗ 3Blue1Brown Visual Series</a>
+                            <a href="https://www.statlearning.com/" target="_blank" class="dm-micro">↗ ISLR Free
+                                Book</a>
+                            <a href="https://betterexplained.com/" target="_blank" class="dm-micro">↗ Better
+                                Explained</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Mathematics and Statistics','How do I earn money from teaching maths and statistics? What platforms, rates, and packages should I offer?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 02 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">02</span>
+                        <span class="dm-title"><span class="dm-emoji">🐍</span> Python & SQL</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">6 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Language Fundamentals</div>
+                        <div class="dm-resources">
+                            <a href="https://docs.python.org/3/tutorial/" target="_blank" class="dm-res">Python Docs
+                                <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://numpy.org/doc/stable/" target="_blank" class="dm-res">NumPy <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://pandas.pydata.org/docs/" target="_blank" class="dm-res">Pandas <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://www.postgresql.org/docs/current/tutorial.html" target="_blank"
+                                class="dm-res">PostgreSQL <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://dev.mysql.com/doc/refman/8.0/en/tutorial.html" target="_blank"
+                                class="dm-res">MySQL <span class="dm-tag dm-tag-ref">ref</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://sqlbolt.com/" target="_blank" class="dm-micro">↗ SQLBolt Interactive</a>
+                            <a href="https://realpython.com/" target="_blank" class="dm-micro">↗ Real Python</a>
+                            <a href="https://sqlite.org/docs.html" target="_blank" class="dm-micro">↗ SQLite Docs</a>
+                            <a href="https://exercism.org/tracks/python" target="_blank" class="dm-micro">↗ Exercism
+                                Practice</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Python and SQL development','What freelance projects can I get on Upwork and Fiverr with Python and SQL skills? What should I charge?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 03 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">03</span>
+                        <span class="dm-title"><span class="dm-emoji">🧹</span> Excel & Data Cleaning</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-free">free</span>
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                        </span>
+                        <span class="dm-count">4 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Tools</div>
+                        <div class="dm-resources">
+                            <a href="https://support.microsoft.com/en-us/excel" target="_blank" class="dm-res">Microsoft
+                                Excel <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://exceljet.net/" target="_blank" class="dm-res">Exceljet <span
+                                    class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://www.contextures.com/" target="_blank" class="dm-res">Pivot Tables Guide
+                                <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://openrefine.org/docs" target="_blank" class="dm-res">OpenRefine <span
+                                    class="dm-tag dm-tag-free">free</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://chandoo.org/wp/" target="_blank" class="dm-micro">↗ Chandoo Excel
+                                Mastery</a>
+                            <a href="https://www.ablebits.com/office-addins-blog/" target="_blank" class="dm-micro">↗
+                                AbleBits Blog</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Excel and data cleaning','How can I earn money offering Excel and data cleaning services? What types of clients need this?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 04 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">04</span>
+                        <span class="dm-title"><span class="dm-emoji">📊</span> Data Analysis & Visualization</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">5 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Libraries & Platforms</div>
+                        <div class="dm-resources">
+                            <a href="https://matplotlib.org/stable/tutorials/index.html" target="_blank"
+                                class="dm-res">Matplotlib <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://seaborn.pydata.org/tutorial.html" target="_blank" class="dm-res">Seaborn
+                                <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://plotly.com/python/plotly-fundamentals/" target="_blank"
+                                class="dm-res">Plotly <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://learn.microsoft.com/en-us/power-bi/fundamentals/" target="_blank"
+                                class="dm-res">Power BI <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://help.tableau.com/current/pro/desktop/en-us/default.htm" target="_blank"
+                                class="dm-res">Tableau <span class="dm-tag dm-tag-ref">ref</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://www.data-to-viz.com/" target="_blank" class="dm-micro">↗ From Data to
+                                Viz</a>
+                            <a href="https://altair-viz.github.io/" target="_blank" class="dm-micro">↗ Altair · Vega</a>
+                            <a href="https://d3js.org/" target="_blank" class="dm-micro">↗ D3.js</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Data Analysis and Visualization with Power BI and Tableau','How do I find clients who need dashboards and data visualization? What projects pay the most?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 05 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">05</span>
+                        <span class="dm-title"><span class="dm-emoji">🤖</span> Machine Learning</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-course">course</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">4 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Courses & Libraries</div>
+                        <div class="dm-resources">
+                            <a href="https://scikit-learn.org/stable/user_guide.html" target="_blank"
+                                class="dm-res">Scikit-Learn <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://www.kaggle.com/learn" target="_blank" class="dm-res">Kaggle Learn <span
+                                    class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://developers.google.com/machine-learning/crash-course" target="_blank"
+                                class="dm-res">Google ML Crash Course <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://www.coursera.org/specializations/machine-learning-introduction"
+                                target="_blank" class="dm-res">Andrew Ng ML <span
+                                    class="dm-tag dm-tag-course">course</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://mlcourse.ai/book/index.html" target="_blank" class="dm-micro">↗ mlcourse.ai
+                                Free</a>
+                            <a href="https://www.statlearning.com/" target="_blank" class="dm-micro">↗ ISLR Statistical
+                                Learning</a>
+                            <a href="https://explained.ai/" target="_blank" class="dm-micro">↗ Explained.ai</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Machine Learning with scikit-learn','What business problems can I solve with machine learning and charge clients for? Give me real project ideas and rates.')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 06 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">06</span>
+                        <span class="dm-title"><span class="dm-emoji">🧠</span> Deep Learning</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-book">book</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">5 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Frameworks & Books</div>
+                        <div class="dm-resources">
+                            <a href="https://www.tensorflow.org/learn" target="_blank" class="dm-res">TensorFlow <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://pytorch.org/tutorials/" target="_blank" class="dm-res">PyTorch <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://keras.io/guides/" target="_blank" class="dm-res">Keras <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://d2l.ai/" target="_blank" class="dm-res">Dive into Deep Learning <span
+                                    class="dm-tag dm-tag-book">book</span></a>
+                            <a href="https://course.fast.ai/" target="_blank" class="dm-res">fast.ai <span
+                                    class="dm-tag dm-tag-free">free</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://cs231n.github.io/" target="_blank" class="dm-micro">↗ Stanford CS231n</a>
+                            <a href="https://cs224n.stanford.edu/" target="_blank" class="dm-micro">↗ Stanford CS224n
+                                NLP</a>
+                            <a href="https://uvadlc-notebooks.readthedocs.io/" target="_blank" class="dm-micro">↗ UvA DL
+                                Notebooks</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Deep Learning with PyTorch and TensorFlow','How can deep learning skills earn me money? What industries pay for this and how do I find those clients?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 07 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">07</span>
+                        <span class="dm-title"><span class="dm-emoji">✨</span> Generative AI</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">5 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">APIs & Tooling</div>
+                        <div class="dm-resources">
+                            <a href="https://platform.openai.com/docs/overview" target="_blank" class="dm-res">OpenAI
+                                API <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://docs.anthropic.com/" target="_blank" class="dm-res">Anthropic / Claude
+                                <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://python.langchain.com/docs/introduction/" target="_blank"
+                                class="dm-res">LangChain <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://huggingface.co/learn/nlp-course" target="_blank" class="dm-res">Hugging
+                                Face NLP <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://modelcontextprotocol.io/docs" target="_blank" class="dm-res">MCP ·
+                                Anthropic <span class="dm-tag dm-tag-ref">ref</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://www.pinecone.io/learn/" target="_blank" class="dm-micro">↗ Pinecone Vector
+                                DB</a>
+                            <a href="https://docs.llamaindex.ai/" target="_blank" class="dm-micro">↗ LlamaIndex</a>
+                            <a href="https://www.promptingguide.ai/" target="_blank" class="dm-micro">↗ Prompting
+                                Guide</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Generative AI and LLMs including OpenAI, Claude, and LangChain','What Generative AI services are the highest paid right now? How do I package this for clients in 2025?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 08 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">08</span>
+                        <span class="dm-title"><span class="dm-emoji">🕵️</span> Agentic AI</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">4 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Frameworks</div>
+                        <div class="dm-resources">
+                            <a href="https://python.langchain.com/docs/how_to/#agents" target="_blank"
+                                class="dm-res">LangChain Agents <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://platform.openai.com/docs/guides/function-calling" target="_blank"
+                                class="dm-res">Function Calling <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://docs.crewai.com/" target="_blank" class="dm-res">CrewAI <span
+                                    class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://microsoft.github.io/autogen/" target="_blank" class="dm-res">AutoGen <span
+                                    class="dm-tag dm-tag-free">free</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://docs.anthropic.com/en/docs/build-with-claude/agents" target="_blank"
+                                class="dm-micro">↗ Claude Agents Guide</a>
+                            <a href="https://arxiv.org/abs/2309.07864" target="_blank" class="dm-micro">↗ ReAct Paper
+                                arXiv</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Agentic AI systems with LangChain CrewAI and AutoGen','How do I sell Agentic AI solutions to businesses? What problems do they solve and how do I price them?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 09 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">09</span>
+                        <span class="dm-title"><span class="dm-emoji">☁️</span> MLOps & Cloud</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-ref">ref</span>
+                            <span class="dm-tag dm-tag-free">free</span>
+                        </span>
+                        <span class="dm-count">4 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Deployment & Infrastructure</div>
+                        <div class="dm-resources">
+                            <a href="https://mlflow.org/docs/latest/index.html" target="_blank" class="dm-res">MLflow
+                                <span class="dm-tag dm-tag-free">free</span></a>
+                            <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html" target="_blank"
+                                class="dm-res">AWS SageMaker <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://cloud.google.com/vertex-ai/docs" target="_blank" class="dm-res">Vertex AI
+                                <span class="dm-tag dm-tag-ref">ref</span></a>
+                            <a href="https://azure.microsoft.com/en-us/products/machine-learning" target="_blank"
+                                class="dm-res">Azure ML <span class="dm-tag dm-tag-ref">ref</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://dvc.org/doc" target="_blank" class="dm-micro">↗ DVC Data Versioning</a>
+                            <a href="https://docs.docker.com/" target="_blank" class="dm-micro">↗ Docker Docs</a>
+                            <a href="https://www.prefect.io/opensource" target="_blank" class="dm-micro">↗ Prefect
+                                Pipelines</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'MLOps and cloud deployment on AWS SageMaker and Docker','What MLOps consulting services can I offer? Which companies pay the most and how do I approach them?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- MODULE 10 -->
+                <details class="ds-module">
+                    <summary>
+                        <span class="dm-num">10</span>
+                        <span class="dm-title"><span class="dm-emoji">📈</span> Business & Storytelling</span>
+                        <span class="dm-badge-row">
+                            <span class="dm-tag dm-tag-book">book</span>
+                            <span class="dm-tag dm-tag-course">course</span>
+                        </span>
+                        <span class="dm-count">3 resources</span>
+                        <span class="dm-chevron">›</span>
+                    </summary>
+                    <div class="dm-body">
+                        <div class="dm-section-label">Communication & Strategy</div>
+                        <div class="dm-resources">
+                            <a href="https://www.storytellingwithdata.com/" target="_blank" class="dm-res">Storytelling
+                                with Data <span class="dm-tag dm-tag-book">book</span></a>
+                            <a href="https://www.coursera.org/learn/analytics-excel" target="_blank"
+                                class="dm-res">Business Analytics <span class="dm-tag dm-tag-course">course</span></a>
+                            <a href="https://www.khanacademy.org/economics-finance-domain/core-finance" target="_blank"
+                                class="dm-res">Finance Fundamentals <span class="dm-tag dm-tag-free">free</span></a>
+                        </div>
+                        <div class="dm-micro-row">
+                            <a href="https://hbr.org/topic/data" target="_blank" class="dm-micro">↗ HBR Data
+                                Articles</a>
+                            <a href="https://mode.com/sql-tutorial/" target="_blank" class="dm-micro">↗ Mode Analytics
+                                SQL</a>
+                        </div>
+                        <div class="dm-ask-row">
+                            <button class="dm-ask-btn"
+                                onclick="askModule(this,'Business analytics and data storytelling','How do I combine data skills with business communication to win high-paying clients and corporate contracts?')">💰
+                                How to earn from this module →</button>
+                            <div class="dm-thinking-row"><span class="td"></span><span class="td"></span><span
+                                    class="td"></span><span style="margin-left:5px">Getting income strategy…</span>
+                            </div>
+                            <div class="dm-ask-output"></div>
+                        </div>
+                    </div>
+                </details>
+
+            </div><!-- /ds-modules-list -->
+        </div>
+    </div><!-- /ds-modules-section -->
+
+    <!-- 12-MONTH ROADMAP STRIP -->
+    <div class="ds-roadmap-strip">
+        <div class="ds-roadmap-inner">
+            <div class="ds-road-label">✦ 12-Month Learning Roadmap · Data Science to Digital Assets</div>
+            <div class="ds-road-path">
+                <span class="ds-road-node highlight">Math</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Python/SQL</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Data Cleaning</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Analysis</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">ML</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Deep Learning</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Gen AI</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node">Agentic AI</span><span class="ds-road-arrow">→</span>
+                <span class="ds-road-node highlight">Digital Assets → Money</span>
+            </div>
+
+            <div class="ds-money-grid">
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">Math + Stats</div>
+                    <div class="dmc-how">Online Tuition</div>
+                    <div class="dmc-rate">$600–$1,500/mo</div>
+                    <div class="dmc-platform">Preply · Wyzant · Outschool · Tutor.com</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">Python + SQL</div>
+                    <div class="dmc-how">Freelance Dev</div>
+                    <div class="dmc-rate">$400–$1,200/mo</div>
+                    <div class="dmc-platform">Upwork · Fiverr · Toptal · Direct clients</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">ML + Deep Learning</div>
+                    <div class="dmc-how">Project Delivery</div>
+                    <div class="dmc-rate">$800–$2,500/mo</div>
+                    <div class="dmc-platform">Upwork · LinkedIn · Corporate clients</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">Gen AI + Agents</div>
+                    <div class="dmc-how">AI Consulting</div>
+                    <div class="dmc-rate">$1,000–$3,000/mo</div>
+                    <div class="dmc-platform">LinkedIn · Retainers · Startups</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">MLOps + Cloud</div>
+                    <div class="dmc-how">Infrastructure Work</div>
+                    <div class="dmc-rate">$1,500–$4,000/mo</div>
+                    <div class="dmc-platform">Toptal · Enterprise · AWS partners</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">Courses (Udemy)</div>
+                    <div class="dmc-how">Passive Royalties</div>
+                    <div class="dmc-rate">$200–$1,500/mo</div>
+                    <div class="dmc-platform">Udemy · Coursera · Teachable</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">Corporate Training</div>
+                    <div class="dmc-how">Workshop Delivery</div>
+                    <div class="dmc-rate">$500–$2,000/day</div>
+                    <div class="dmc-platform">LinkedIn outreach · Direct HR contact</div>
+                </div>
+                <div class="ds-money-cell">
+                    <div class="dmc-skill">All 10 Modules</div>
+                    <div class="dmc-how">Combined Total</div>
+                    <div class="dmc-rate">$5,000–$15,000+</div>
+                    <div class="dmc-platform">Da Vinci Level · Every skill monetised</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER ═══ -->
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand">Affiliate<span>Math</span></div>
+                <div class="footer-domain">affiliatemath.xyz · by Rizwan Ali · Da Vinci Resolution</div>
+                <div class="footer-desc">Graphic Designer, Python Developer & Data Science Instructor solving real-world
+                    problems across maths, science, web development, machine learning and design. National &
+                    international clients welcome.</div>
+            </div>
+            <div>
+                <div class="footer-heading">Services</div>
+                <ul class="footer-list">
+                    <li><a href="#services">Maths & Science Tuition</a></li>
+                    <li><a href="#services">Python Development</a></li>
+                    <li><a href="#services">HTML/CSS/JS · React</a></li>
+                    <li><a href="#services">FastAPI Backend</a></li>
+                    <li><a href="#services">Web Scraping</a></li>
+                    <li><a href="#services">Machine Learning</a></li>
+                    <li><a href="#services">Canva Design</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-heading">Platforms</div>
+                <ul class="footer-list">
+                    <li><a href="https://preply.com" target="_blank">Preply →</a></li>
+                    <li><a href="https://www.wyzant.com" target="_blank">Wyzant →</a></li>
+                    <li><a href="https://outschool.com" target="_blank">Outschool →</a></li>
+                    <li><a href="https://www.tutor.com" target="_blank">Tutor.com →</a></li>
+                    <li><a href="https://www.upwork.com" target="_blank">Upwork →</a></li>
+                    <li><a href="https://www.fiverr.com" target="_blank">Fiverr →</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-heading">Connect</div>
+                <ul class="footer-list">
+                    <li><a href="https://www.linkedin.com/in/rizwan-ali-389660156/" target="_blank">LinkedIn →</a></li>
+                    <li><a href="https://github.com/KhanRiyazi" target="_blank">GitHub →</a></li>
+                    <li><a href="https://www.youtube.com/@ThisOne-007" target="_blank">YouTube →</a></li>
+                    <li><a href="https://x.com/RizwanA96852028" target="_blank">X / Twitter →</a></li>
+                    <li><a href="https://www.behance.net/rizwanali3251" target="_blank">Behance →</a></li>
+                    <li><a href="https://dribbble.com/khanRiyazi" target="_blank">Dribbble →</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span>Rizwan Ali</span> · affiliatemath.xyz · All rights reserved</p>
+            <p>Da Vinci Resolution · <span>Real World Problem Solving</span> · Every Discipline Mastered</p>
+        </div>
+    </footer>
+
+    <a href="#hire" class="float-hire" id="floatHire">✦ Hire Rizwan</a>
+
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
